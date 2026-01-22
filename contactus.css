@@ -1,0 +1,56 @@
+.mine{
+    width: 800px;
+    height: 40px;
+    background-color: bisque;
+}
+.yours{
+    width: 800px;
+    height: 150px;
+    background-color: blueviolet;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.his{
+    width: 800px;
+    height: 140px;
+    background-color: bisque;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    padding-top: 10px;
+}
+.hers{
+    width: 800px;
+    height: 250px;
+    background-color: azure;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.ours{
+   width: 800px;
+   height: 70px;
+background-color: aqua;
+margin-top: 10px;
+padding-top: 30px;
+text-align: center;
+}
+.juju{
+    width: 790px;
+    margin-bottom: 10px;
+}
+.kuku{
+     width: 790px;
+    margin-bottom: 10px;
+}
+.mama{
+     width: 790px;
+    margin-bottom: 10px;
+}
+.dada{
+     width: 790px;
+    margin-bottom: 6px;
+    text-align: center;
+}
+.yyy{
+    width: 800px;
+    height: 250px;
+}
